@@ -1,0 +1,16 @@
+CustomerID,CustomerName,Gender,Age,AnnualIncomeINR,SpendingScore,Recency,Frequency,Monetary,Cluster
+1,Aarav Sharma,Male,19,450000,39,61,3,450000,2
+2,Diya Reddy,Female,21,520000,81,19,4,520000,0
+3,Vivaan Patel,Male,20,480000,6,94,4,480000,2
+4,Ananya Verma,Female,23,610000,77,23,4,610000,0
+5,Aditya Kumar,Male,31,790000,40,60,6,790000,2
+6,Isha Singh,Female,22,540000,76,24,4,540000,0
+7,Kabir Rao,Male,35,880000,6,94,7,880000,2
+8,Meera Nair,Female,23,620000,94,6,4,620000,0
+9,Arjun Mehta,Male,64,1900000,3,97,12,1900000,1
+10,Saanvi Gupta,Female,30,780000,72,28,6,780000,0
+11,Rohan Das,Male,67,2100000,14,86,13,2100000,1
+12,Priya Joshi,Female,35,950000,99,1,7,950000,0
+13,Yash Jain,Male,58,1700000,15,85,11,1700000,1
+14,Kavya Iyer,Female,24,650000,77,23,4,650000,0
+15,Krishna Choudhary,Male,37,980000,13,87,7,980000,2
